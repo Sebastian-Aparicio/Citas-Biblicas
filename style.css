@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('imagenes/biblbia.jpg') no-repeat center center/cover;
+}
+
+.contenido-centrado{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor{
+    width: 80vw;
+    max-width: 600px;
+    min-height: 400px;
+    background-color: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+#titulo{
+    font-family: 'Courgette', cursive;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contenedor-interno{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+#texto{
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #111;
+}
+
+#cita{
+    font-size: 1.2rem;
+    font-family: 'Courgette', cursive;
+    color: #555;
+}
+
+#cambiar-cita{
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 12px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#cambiar-cita:hover{
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media(max-width: 500px){
+    .contenedor{
+        width: 90vw;
+        padding: 20px;
+    }
+
+    #texto{
+        font-size: 1.4rem;
+    }
+
+    #cita{
+        font-size: 1rem;
+    }
+
+    #cambiar-cita{
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+}
